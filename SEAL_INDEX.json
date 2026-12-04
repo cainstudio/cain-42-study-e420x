@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e420x-cross-mission-memory-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e420x-cross-mission-memory-2026-11-27/",
+   "decision_id": "fd_b27128d387d24ae4b07ea675",
+   "ip_flagged": 0,
+   "merkle_root": "da1bd8741fa1e132fbf3af25f7c1b76a24fa1b2a890210417b60933d9cb0155c",
+   "seal_label": "OMEGA-000000576",
+   "seal_number": 576,
+   "sealed_at": "2026-11-27T15:02:59Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e420x_offline.py: exit 0 \u00b7 30/30 checks passed"
+  }
+ }
+}
